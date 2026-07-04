@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="DeepWork Launcher icon">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171129"/>
+      <stop offset="1" stop-color="#0b0814"/>
+    </linearGradient>
+    <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9CF73"/>
+      <stop offset="1" stop-color="#C9A227"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)" stroke="#E9CF73" stroke-opacity="0.25" stroke-width="6"/>
+  <!-- terminal prompt chevron -->
+  <path d="M150 156 L286 256 L150 356" fill="none" stroke="url(#markGrad)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <!-- royal purple cursor underscore -->
+  <rect x="308" y="330" width="102" height="30" rx="15" fill="#8B5CF6" filter="url(#glow)"/>
+</svg>

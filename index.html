@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepWork Launcher — Your phone, minus the noise</title>
+  <meta name="description" content="DeepWork Launcher is a minimal Android launcher for deep work: a distraction-free home screen, one-switch Deep Work Mode, built-in to-dos, notes, a Pomodoro timer and focus streaks. No ads. No tracking. Everything on-device." />
+  <meta property="og:title" content="DeepWork Launcher — Your phone, minus the noise" />
+  <meta property="og:description" content="A minimal Android launcher with Deep Work Mode, Pomodoro, to-dos, notes and focus streaks. No ads, no tracking." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/screenshot-1.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======== NAV ======== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.svg" alt="DeepWork Launcher icon" />
+        DeepWork Launcher
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">Workflow</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="whats-new.html">What's New</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.deepwork.launcher">Download</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======== HERO ======== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="app-badge reveal in"><img src="assets/icon.svg" alt="" aria-hidden="true" /> Minimal Android launcher for focus</span>
+          <h1 class="reveal in">Your phone, <span class="grad">minus the noise</span></h1>
+          <p class="lead reveal in d1">
+            DeepWork Launcher replaces your busy home screen with just what matters — a clock, your
+            essentials, and one switch that silences everything else. Built-in to-dos, notes, a
+            Pomodoro timer and streaks keep the focus going.
+          </p>
+          <div class="hero-actions reveal in d2">
+            <div class="store-badges">
+              <a href="https://play.google.com/store/apps/details?id=com.deepwork.launcher" aria-label="Get DeepWork Launcher on Google Play">
+                <img src="assets/badge-googleplay.svg" alt="Get it on Google Play" />
+              </a>
+            </div>
+            <a class="btn btn-ghost" href="#features">See what's inside</a>
+          </div>
+          <div class="stats reveal in d3">
+            <div class="stat"><b>1 switch</b><span>to enter Deep Work</span></div>
+            <div class="stat"><b>0 ads</b><span>no tracking, ever</span></div>
+            <div class="stat"><b>100%</b><span>data stays on-device</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal in d2" aria-hidden="false">
+          <div class="phone behind left"><img src="assets/app-2.png" alt="" loading="lazy" aria-hidden="true" /></div>
+          <div class="phone front"><img src="assets/app-1.png" alt="DeepWork Launcher home screen with a minimal clock, screen time and search" /></div>
+          <div class="phone behind right"><img src="assets/app-6.png" alt="" loading="lazy" aria-hidden="true" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== FEATURES ======== -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Features</span>
+          <h2>Everything you need to focus. <span class="grad">Nothing you don't.</span></h2>
+          <p class="lead">A launcher, a task list, a timer and a habit tracker — merged into one calm surface.</p>
+        </div>
+
+        <div class="cards">
+          <div class="card reveal">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg></div>
+            <h3>Deep Work Mode</h3>
+            <p>Flip one switch and your phone locks down to Home with only the apps you allow — no feeds, no settings, no escape hatches until you choose to exit.</p>
+          </div>
+          <div class="card reveal d1">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+            <h3>Distraction-free Home</h3>
+            <p>A clean clock, date and your one essential shortcut. Drag anything anywhere, pick from 10 clock faces and 10 battery styles — or show nothing at all.</p>
+          </div>
+          <div class="card reveal d2">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div>
+            <h3>To-dos at unlock</h3>
+            <p>Plan the day the moment you pick up your phone — a full task list lives one swipe from Home, with a date picker to review any day.</p>
+          </div>
+          <div class="card reveal d3">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+            <h3>Quick notes</h3>
+            <p>Capture thoughts without opening another app. Notes are dated automatically so you can jump back to any day's thinking.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></div>
+            <h3>Floating Pomodoro</h3>
+            <p>25-minute focus blocks with a floating timer that follows you to every screen — you always know where you stand in the session.</p>
+          </div>
+          <div class="card reveal d1">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+            <h3>Consistency streaks</h3>
+            <p>GitHub-style heatmaps track every day you entered Deep Work, finished a Pomodoro or simply stayed with the launcher — focus becomes a habit you can see.</p>
+          </div>
+          <div class="card reveal d2">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/><line x1="3" y1="3" x2="21" y2="21"/></svg></div>
+            <h3>Notification filter</h3>
+            <p>Every app stays allowed by default — mute just the noisy ones, so the people who matter can still reach you during focus time.</p>
+          </div>
+          <div class="card reveal d3">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Block &amp; hide apps</h3>
+            <p>Remove time-sinks from your app list entirely, or hide them until you deliberately go looking — out of sight really is out of mind.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== WORKFLOW ======== -->
+    <section id="workflow">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How it works</span>
+          <h2>Set up once. <span class="grad">Focus every day.</span></h2>
+          <p class="lead">From install to your first deep work session in about two minutes.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div>
+              <h3>Make it your home</h3>
+              <p>Install, open, and tap "Set as default" — DeepWork Launcher becomes what you see every time you unlock your phone.</p>
+            </div>
+          </div>
+          <div class="step reveal d1">
+            <div>
+              <h3>Keep only the essentials</h3>
+              <p>Choose the handful of apps allowed during focus time, block or hide the time-sinks, and pick a theme, clock and font that feel calm to you.</p>
+            </div>
+          </div>
+          <div class="step reveal d2">
+            <div>
+              <h3>Flip on Deep Work Mode</h3>
+              <p>One switch restricts the phone to Home and your allowed apps. Noisy notifications are muted; the ones you kept still come through.</p>
+            </div>
+          </div>
+          <div class="step reveal d3">
+            <div>
+              <h3>Work in Pomodoro blocks</h3>
+              <p>Start a 25-minute focus block. The floating timer stays with you on every screen, and each finished block feeds your streak.</p>
+            </div>
+          </div>
+          <div class="step reveal d3">
+            <div>
+              <h3>Watch the habit build</h3>
+              <p>Check your consistency heatmaps — every green day is a day you protected your attention. Don't break the chain.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== BENEFITS ======== -->
+    <section id="benefits">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why it works</span>
+          <h2>Less phone. <span class="grad">More life.</span></h2>
+        </div>
+        <div class="benefits">
+          <div class="benefit reveal"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Fewer mindless unlocks</h3><p>When Home shows a clock instead of a grid of temptations, "just checking" stops being automatic.</p></div></div>
+          <div class="benefit reveal d1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Real, protected focus time</h3><p>Deep Work Mode makes the distracting path the hard path — your best hours stay yours.</p></div></div>
+          <div class="benefit reveal d2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>One app instead of four</h3><p>Launcher, to-do list, notes and focus timer in a single place — fewer apps competing for your attention.</p></div></div>
+          <div class="benefit reveal"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Motivation you can see</h3><p>Streak heatmaps turn invisible discipline into a visible chain you won't want to break.</p></div></div>
+          <div class="benefit reveal d1"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Private by design</h3><p>Tasks, notes and streaks never leave your device. No account, no analytics, no ads.</p></div></div>
+          <div class="benefit reveal d2"><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><div><h3>Calm that fits you</h3><p>Premium Golden, Royal Purple, Radium and custom accent themes — minimal doesn't have to mean boring.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SCREENSHOTS ======== -->
+    <section id="screenshots">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Screenshots</span>
+          <h2>Take the <span class="grad">tour</span></h2>
+          <p class="lead">Swipe through the launcher, exactly as it looks on your phone.</p>
+        </div>
+
+        <div class="carousel-wrap reveal">
+          <div class="carousel" tabindex="0" aria-label="App screenshots carousel">
+            <figure class="shot"><div class="phone"><img src="assets/app-1.png" alt="Minimal home screen with clock, screen time and search" loading="lazy" /></div><figcaption>Home — just the essentials</figcaption></figure>
+            <figure class="shot"><div class="phone"><img src="assets/app-2.png" alt="Settings screen with the Deep Work Mode switch" loading="lazy" /></div><figcaption>One switch to Deep Work</figcaption></figure>
+            <figure class="shot"><div class="phone"><img src="assets/app-3.png" alt="Distraction-free alphabetical app list" loading="lazy" /></div><figcaption>A quiet, text-first app list</figcaption></figure>
+            <figure class="shot"><div class="phone"><img src="assets/app-4.png" alt="Built-in to-do list with date picker and history" loading="lazy" /></div><figcaption>Plan your day at unlock</figcaption></figure>
+            <figure class="shot"><div class="phone"><img src="assets/app-5.png" alt="Pomodoro focus timer" loading="lazy" /></div><figcaption>Pomodoro focus blocks</figcaption></figure>
+            <figure class="shot"><div class="phone"><img src="assets/app-6.png" alt="Consistency streak heatmaps for Deep Work and launcher use" loading="lazy" /></div><figcaption>Make focus a habit</figcaption></figure>
+            <figure class="shot"><div class="phone"><img src="assets/app-7.png" alt="Personalisation screen with themes, fonts and clock styles" loading="lazy" /></div><figcaption>Themes, fonts &amp; clock faces</figcaption></figure>
+            <figure class="shot"><div class="phone"><img src="assets/app-8.png" alt="Battery style gallery with twelve styles" loading="lazy" /></div><figcaption>Twelve battery styles &amp; more</figcaption></figure>
+          </div>
+          <div class="car-btns">
+            <button class="car-btn prev" aria-label="Previous screenshot">←</button>
+            <button class="car-btn next" aria-label="Next screenshot">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== FAQ ======== -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, <span class="grad">answered</span></h2>
+        </div>
+
+        <div class="faq reveal">
+          <details>
+            <summary>Is DeepWork Launcher free?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Yes — the core launcher, Deep Work Mode, to-dos, notes, Pomodoro and streaks are free. A Premium upgrade (monthly, yearly, or a one-time Lifetime purchase) unlocks extras like all themes, fonts, clock and battery styles, the notification filter, app blocking and custom gestures.</p>
+          </details>
+          <details>
+            <summary>Does it collect my data?<span class="plus" aria-hidden="true"></span></summary>
+            <p>No. There are no accounts, no analytics and no ads. Your tasks, notes, streaks and settings are stored only on your device. See our <a href="privacy.html">Privacy Policy</a> for the details.</p>
+          </details>
+          <details>
+            <summary>What exactly does Deep Work Mode do?<span class="plus" aria-hidden="true"></span></summary>
+            <p>It restricts the launcher to the Home screen and shows only the apps you explicitly allowed. Other screens — settings, the full app list, features — are unavailable until you tap the exit icon and confirm. Notifications you've muted stay silent; everything else still arrives.</p>
+          </details>
+          <details>
+            <summary>Can I still receive important notifications while focusing?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Yes. The notification filter works as an allow-by-default list: every app can notify you until you switch it off. Mute the noisy ones and calls or messages from apps you kept enabled come through as normal.</p>
+          </details>
+          <details>
+            <summary>How do I set it as my default launcher — and can I go back?<span class="plus" aria-hidden="true"></span></summary>
+            <p>On first launch, tap the "Set as default" prompt and choose DeepWork Launcher as your Home app. You can switch back anytime from the launcher's own settings ("Enable System Launcher") or from Android's Settings → Default apps.</p>
+          </details>
+          <details>
+            <summary>Will it slow my phone down or drain battery?<span class="plus" aria-hidden="true"></span></summary>
+            <p>No — it's a lightweight launcher with a dark, mostly-static UI and no background syncing. It typically uses less power than a stock launcher full of widgets and feeds.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== DOWNLOAD CTA ======== -->
+    <section id="download">
+      <div class="container">
+        <div class="cta-band reveal">
+          <span class="eyebrow" style="justify-content:center">Get started</span>
+          <h2>Ready to take your <span class="grad">attention back?</span></h2>
+          <p class="lead">Install DeepWork Launcher, flip one switch, and see what your phone feels like without the noise.</p>
+          <div class="store-badges">
+            <a href="https://play.google.com/store/apps/details?id=com.deepwork.launcher" aria-label="Get DeepWork Launcher on Google Play">
+              <img src="assets/badge-googleplay.svg" alt="Get it on Google Play" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="index.html"><img src="assets/icon.svg" alt="DeepWork Launcher icon" /> DeepWork Launcher</a>
+          <p>The minimal Android launcher for deep work. Your phone, minus the noise.</p>
+          <div class="store-badges">
+            <a href="https://play.google.com/store/apps/details?id=com.deepwork.launcher" aria-label="Get DeepWork Launcher on Google Play">
+              <img src="assets/badge-googleplay.svg" alt="Get it on Google Play" style="height:44px" />
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="whats-new.html">What's New</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal &amp; contact</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="mailto:edwardsundarsingh12@gmail.com">edwardsundarsingh12@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span data-year>2026</span> DeepWork Launcher. All rights reserved.</span>
+        <span>Made for people who'd rather live than scroll.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
